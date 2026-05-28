@@ -1,0 +1,25 @@
+{
+  "name": "simple-get-api",
+  "version": "1.0.0",
+  "description": "simple-get-api",
+  "main": "index.js",
+  "scripts": {
+      "dev": "node --watch app.js ",
+    "start": "node app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/m-rehanamjad/simple-get-api.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/m-rehanamjad/simple-get-api/issues"
+  },
+  "homepage": "https://github.com/m-rehanamjad/simple-get-api#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
